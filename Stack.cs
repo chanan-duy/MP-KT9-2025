@@ -26,7 +26,7 @@ public class Stack<T> where T : IComparable<T>
 
         _list.RemoveAt(_list.Count - 1);
 
-        if (_listMax.Count != 0 && last.CompareTo(_listMax.Last()) == 0)
+        if (last.CompareTo(_listMax.Last()) == 0)
         {
             _listMax.RemoveAt(_listMax.Count - 1);
         }
