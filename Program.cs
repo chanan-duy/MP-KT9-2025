@@ -22,10 +22,25 @@ public static class MainLogic
         stack.Pop();
     }
 
+    private static void TestPair()
+    {
+        const string s1 = "s1";
+        const string s2 = "s2";
+
+        var pair = new Pair<string>(s1, s2);
+
+        Console.WriteLine($"pair: {pair.First} {pair.Second}");
+
+        pair.Swap();
+
+        Console.WriteLine($"pair after swap: {pair.First} {pair.Second}");
+    }
+
     public static void RunLogic()
     {
         TestStack();
         Console.Write(Environment.NewLine);
+        TestPair();
     }
 }
 
