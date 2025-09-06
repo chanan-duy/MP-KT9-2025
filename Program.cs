@@ -36,11 +36,25 @@ public static class MainLogic
         Console.WriteLine($"pair after swap: {pair.First} {pair.Second}");
     }
 
+    private static void TestCalculator()
+    {
+        var calculator = new Calculator<decimal>();
+
+        Console.WriteLine($"zero: {calculator.Zero()}");
+
+        const decimal x = 3;
+        const decimal y = 5 * 743;
+
+        Console.WriteLine($"{x} + {y}: {calculator.Add(x, y)}");
+    }
+
     public static void RunLogic()
     {
         TestStack();
         Console.Write(Environment.NewLine);
         TestPair();
+        Console.Write(Environment.NewLine);
+        TestCalculator();
     }
 }
 
